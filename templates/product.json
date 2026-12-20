@@ -124,10 +124,29 @@
         "title": "Related products",
         "content": ""
       }
+    },
+    "17978032684e9bbca0": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_reviews_all_reviews_eCFMEB": {
+          "type": "shopify://apps/klaviyo-reviews/blocks/all-reviews/db20e365-d984-4ac4-9655-e1588d951ca9",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "klaviyo_reviews_all_reviews_eCFMEB"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "separate_section_with_border": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false
+      }
     }
   },
   "order": [
     "main",
-    "related-products"
+    "related-products",
+    "17978032684e9bbca0"
   ]
 }
