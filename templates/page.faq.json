@@ -106,14 +106,14 @@
           "type": "question",
           "settings": {
             "question": "What is the Nutritional Information for Ground and Whole Bean Happy Bear Coffee?",
-            "answer": "<p>The ingredients are as follows: 100% Arabica Coffee, Natural & Artificial Flavors. Since flavors are proprietary (means it's top secret information) we do not provide a more extensive breakdown. The FDA only requires that the major allergens (Milk, Dairy, Eggs, Wheat, Gluten, Tree Nuts, Peanuts, Soy, Fish, Shellfish) are disclosed if present. None of our ground or whole bean coffees contain any of these allergens.</p>"
+            "answer": "<p>The ingredients are as follows: 100% Arabica Coffee, Natural & Artificial Flavors. Since flavors are proprietary (means it's top secret information) we do not provide a more extensive breakdown. The FDA requires major allergens to be disclosed if present. None of our ground or whole bean coffees contain milk, eggs, wheat, tree nuts, peanuts, soy, fish, shellfish or sesame. If you have a severe allergy, please email sales@happybearcoffee.com before ordering.</p>"
           }
         },
         "question_nTQ7nj": {
           "type": "question",
           "settings": {
             "question": "Is your coffee Gluten Free?",
-            "answer": "<p>While not currently certified, our ground and whole bean coffee do NOT contain any gluten or wheat ingredients. Coffee is the only product in our facilities and it never comes into contact with anything containing wheat or gluten.</p>"
+            "answer": "<p>While not currently certified, our ground and whole bean coffees do NOT contain any gluten or wheat ingredients. If you have celiac disease or a severe allergy, please email sales@happybearcoffee.com before ordering.</p>"
           }
         },
         "question_jAMqiB": {
